@@ -886,8 +886,8 @@ class Stability_implementation(object):
         plt.xlim([0.0, lam_k_max])
         plt.ylim([0.0, lam_mu_max])
 
-        plt.xlabel(r"$\Delta t\cdot \kappa }$", labelpad=0.0)
-        plt.ylabel(r"$\Delta t\cdot \mu }$", labelpad=0.0)
+        plt.xlabel(r"$\Delta t\cdot \kappa$", labelpad=0.0)
+        plt.ylabel(r"$\Delta t\cdot \mu$", labelpad=0.0)
         if self.RKN:
             plt.title(f"{title}")
         if self.radius:
